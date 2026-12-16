@@ -36,3 +36,4 @@ python main.py
 ## Future improvements
 - Stock levels for each item
 - Numbered menu instead of typing item names
+- A GUI
