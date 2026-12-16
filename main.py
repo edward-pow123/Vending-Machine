@@ -1,6 +1,5 @@
 import pprint 
 
-
 #initilizing variables
 items_bought = []
 cost = 0.0
@@ -41,15 +40,12 @@ if print_cost == "y":
     pprint.pprint(ITEM_COST)
     print("")
 
-#enters number of items
-
-
 while complete == False:
 #asks user for items and works out cost then ouputs cost
-
     try:
         num_of_items=int(input("How many items would you like: "))
         print()
+        complete = True
         for i in range(num_of_items):
             complete = False
             while complete == False:
@@ -73,7 +69,6 @@ print("Your price is: " + str(cost) +"\n")
 
 #inputing money and adding it to paid
 while payment_complete == False:
-
     print("These are the allowed coins:")
     pprint.pprint(ALLOWED_COINS)
     print("\nEnter coin, enter '.' to stop\n")
@@ -100,11 +95,9 @@ while payment_complete == False:
         print("PAYMENT COMPLETE NO CHANGE")
         payment_complete = True
         
-
     elif paid > cost:
         print(f"PAYMENT COMPLETE YOUR CHANGE IS : £{round(paid-cost, 2)}")
-        payment_complete = True
-        
+        payment_complete = True 
 
     else:
         print(f"INSUFFICIENT FUNDS RETURNING: £{round(paid, 2)}")
